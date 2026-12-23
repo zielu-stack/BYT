@@ -387,3 +387,4 @@
 )
 
 #include "rozdzialy/komunikacja.typ"
+#include "rozdzialy/organizacja.typ"
