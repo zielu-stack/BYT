@@ -387,3 +387,125 @@
 )
 
 #include "rozdzialy/komunikacja.typ"
+
+
+= Plan zarządzania projektem
+
+== Cel i organizacja pracy
+
+Celem projektu jest opracowanie kompletnej i spójnej dokumentacji analitycznej
+systemu informatycznego uczelni „KTAJP”, obejmującej wymagania funkcjonalne i
+niefunkcjonalne, diagram przypadków użycia, scenariusze oraz makiety interfejsu
+użytkownika. Prace są realizowane iteracyjnie, a wyniki każdego etapu podlegają
+weryfikacji przed rozpoczęciem kolejnego etapu.
+
+Zadania są prowadzone w repozytorium GitHub za pomocą Issues i tablicy projektu.
+Każde zadanie ma przypisaną osobę odpowiedzialną, termin wykonania, kryteria
+akceptacji i osobę weryfikującą. Zespół wyznacza koordynatora odpowiedzialnego
+za harmonogram, organizację spotkań i monitorowanie postępów. Pozostali
+członkowie zespołu odpowiadają za przydzielone obszary dokumentacji oraz
+wzajemną weryfikację wyników.
+
+== Harmonogram i kamienie milowe
+
+Przyjęto orientacyjny czterotygodniowy harmonogram. Terminy mogą zostać
+dostosowane do daty oddania projektu oraz dostępności członków zespołu.
+
+#table(
+  columns: (0.65fr, 1fr, 2.1fr, 2.5fr),
+  inset: 6pt,
+  align: horizon,
+  table.header(
+    [*ID*], [*Termin*], [*Kamień milowy*], [*Kryterium akceptacji*],
+  ),
+  [M1], [Tydzień 1],
+  [Zakończenie analizy wymagań],
+  [Zatwierdzono zakres projektu, listę aktorów oraz wymagania funkcjonalne
+    i niefunkcjonalne.],
+  [M2], [Tydzień 2],
+  [Opracowanie modelu przypadków użycia],
+  [Diagram i scenariusze są spójne z wymaganiami; opisano przepływy
+    podstawowe i alternatywne.],
+  [M3], [Tydzień 3],
+  [Przygotowanie makiet interfejsu],
+  [Makiety odpowiadają scenariuszom, rolom użytkowników oraz stanom
+    alternatywnym.],
+  [M4], [Tydzień 4],
+  [Weryfikacja końcowa i oddanie projektu],
+  [Usunięto błędy krytyczne, przeprowadzono przegląd dokumentacji, a plik
+    PDF generuje się poprawnie i został zaakceptowany przez zespół.],
+)
+
+Osiągnięcie kamienia milowego następuje dopiero po spełnieniu określonego
+kryterium akceptacji i potwierdzeniu go przez zespół podczas przeglądu.
+Niespełnione kryteria skutkują utworzeniem zadań naprawczych i ustaleniem
+nowego terminu weryfikacji.
+
+== Spotkania zespołu
+
+- *Kick-off meeting (na początku projektu, 30–45 minut):* ustalenie zakresu,
+  podział zadań, określenie priorytetów i terminów oraz uzgodnienie zasad
+  współpracy w repozytorium.
+- *Status meeting (raz w tygodniu, 15–20 minut):* każdy członek zespołu
+  przedstawia wykonane zadania, planowane działania oraz napotkane
+  problemy. Zespół aktualizuje tablicę projektu i ustala dalsze kroki.
+- *Milestone review (na koniec każdego etapu, 30 minut):* prezentacja
+  wypracowanych rezultatów, sprawdzenie kryteriów akceptacji i decyzja
+  o zatwierdzeniu etapu albo konieczności wprowadzenia poprawek.
+- *Spotkanie końcowe (po zakończeniu prac, 30 minut):* zatwierdzenie
+  finalnej dokumentacji oraz krótkie podsumowanie tego, co się udało
+  i co można poprawić w kolejnych projektach (retrospektywa).
+- *Spotkania dodatkowe:* organizowane w przypadku problemów blokujących
+  dalszą realizację zadania lub konieczności uzgodnienia istotnej zmiany.
+
+Po każdym spotkaniu koordynator zapisuje krótką notatkę zawierającą datę,
+ustalenia, decyzje, zadania do wykonania, osoby odpowiedzialne oraz terminy.
+Notatki są dostępne dla całego zespołu.
+
+== Monitorowanie i weryfikacja postępów
+
+Postępy są monitorowane na tablicy projektu GitHub. Każde zadanie ma jeden
+z następujących statusów: Do zrobienia (To do), W trakcie (In progress),
+Do weryfikacji (In review) lub Zakończone (Done). Problemy uniemożliwiające
+realizację zadania oznaczane są dodatkowo jako Blocked.
+
+Podczas cotygodniowego spotkania zespół weryfikuje:
+- liczbę zakończonych zadań względem liczby zadań zaplanowanych na dany etap,
+- zgodność rzeczywistych postępów z harmonogramem i kamieniami milowymi,
+- zadania po terminie, otwarte problemy i zależności między zadaniami,
+- wyniki przeglądu merytorycznego i liczbę błędów wymagających poprawy.
+
+W przypadku opóźnienia koordynator wraz z zespołem ustala przyczynę,
+działania naprawcze oraz aktualizuje harmonogram. Jeżeli jest to konieczne,
+zadania są dzielone na mniejsze części lub przekazywane innym członkom
+zespołu.
+
+== Kontrola jakości i zasady akceptacji zadań
+
+Zmiany w dokumentacji są wprowadzane na osobnych gałęziach repozytorium Git.
+Przed połączeniem zmian z główną gałęzią co najmniej jeden inny członek
+zespołu sprawdza Pull Request. Zadanie uznaje się za zakończone, gdy:
+
+- spełnia ustalone kryteria akceptacji,
+- zostało zweryfikowane przez innego członka zespołu (peer review),
+- jest spójne z pozostałymi elementami dokumentacji,
+- poprawki wynikające z przeglądu zostały uwzględnione,
+- zmiany zostały połączone z główną gałęzią i zadanie ma status Done.
+
+Podczas końcowej weryfikacji sprawdzana jest zgodność wymagań z przypadkami
+użycia, scenariuszami i makietami interfejsu, w tym obsługa przepływów
+alternatywnych oraz uprawnień użytkowników. Zespół sprawdza również
+kompletność plików graficznych, poprawność odwołań, spisów i numeracji
+rozdziałów oraz możliwość wygenerowania dokumentacji PDF z kodu Typst.
+
+== Zarządzanie ryzykiem i zmianami
+
+Najważniejsze ryzyka dotyczą opóźnień w wykonaniu zadań, nieobecności
+członków zespołu, niespójności pomiędzy wymaganiami, diagramami i makietami
+oraz problemów technicznych z repozytorium lub generowaniem dokumentacji.
+
+W celu ograniczenia ryzyka zespół stosuje regularne przeglądy postępów,
+wzajemną weryfikację pracy, częste zapisywanie zmian w Git oraz bieżące
+aktualizowanie listy zadań. Każda istotna zmiana zakresu projektu jest
+zgłaszana jako Issue, oceniana pod kątem wpływu na harmonogram i pozostałe
+elementy dokumentacji, a następnie zatwierdzana przez zespół.
