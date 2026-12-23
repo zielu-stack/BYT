@@ -385,3 +385,5 @@
   image("images/ui-15a-egzamin-bledne-dane.pdf", width: 100%),
   caption: [Planowanie egzaminu, przepływ 3a: dane nieprawidłowe lub kolidujące],
 )
+
+#include "rozdzialy/komunikacja.typ"
