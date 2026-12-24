@@ -3,3 +3,6 @@ out/
 .vscode/*
 .venv
 main.pdf
+.idea/
+test.typ
+rozdzialy/*.pdf
